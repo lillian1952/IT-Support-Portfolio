@@ -1,7 +1,3 @@
-# IT-Support-Portfolio
-My professional IT support and systems administration portfolio.
-IT Support & Systems Administration Portfolio
-
 About Me
 
 I am an Information Systems graduate with practical experience in IT support, systems administration, troubleshooting and Microsoft 365 administration.
